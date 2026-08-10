@@ -1,0 +1,540 @@
+[{
+  "_id": {
+    "$oid": "6a49c0f9b49e950b5f6c94f9"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214296/woou3qdfnese7zv3lpdx_owh14x.webp",
+  "descripcion": "Origami hecho por alumnos de Basicos para la Expo 2017",
+  "idEscenario": {
+    "$oid": "6a4715083b069b67bb29b44f"
+  },
+  "position": "-2.400 2.350 -1.550",
+  "rotation": "0 15 3",
+  "createdAt": {
+    "$date": "2026-07-05T02:27:05.861Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:53:11.346Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49c323b49e950b5f6c9565"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214311/hiobln38lpsix7nicc5k_xbjksq.webp",
+  "descripcion": "Generacion 2025 de Graduandos, Promocion 32",
+  "idEscenario": {
+    "$oid": "6a4715083b069b67bb29b453"
+  },
+  "position": "0.350 2.650 -3.850",
+  "rotation": "0 -10 0",
+  "createdAt": {
+    "$date": "2026-07-05T02:36:19.828Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T06:04:01.352Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49c3e1b49e950b5f6c957b"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214314/j2imgeymmn73sncgrpwl_sgssi6.webp",
+  "descripcion": "Presentacion Instrumental por alumnos de Basicos",
+  "idEscenario": {
+    "$oid": "6a4763352aed124e6ab3d3e3"
+  },
+  "position": "-2.700 2.000 -4.450",
+  "rotation": "0 0 0",
+  "createdAt": {
+    "$date": "2026-07-05T02:39:29.176Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:16:39.567Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49c51bb49e950b5f6c9585"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214299/ahstertrfaoswt5s71n0_pedjxy.webp",
+  "descripcion": "Artistas invitados para la Expo 2017",
+  "idEscenario": {
+    "$oid": "6a4763352aed124e6ab3d3e3"
+  },
+  "position": "3.900 2.000 -3.950",
+  "rotation": "0 -10 0",
+  "createdAt": {
+    "$date": "2026-07-05T02:44:43.548Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:54:37.603Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49c5fab49e950b5f6c958a"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214302/bp9e3acembtlncadttoc_f860mr.webp",
+  "descripcion": "Alumnos destacados 2016",
+  "idEscenario": {
+    "$oid": "6a4763352aed124e6ab3d3e3"
+  },
+  "position": "0.550 2.000 -4.050",
+  "rotation": "0 0 0",
+  "createdAt": {
+    "$date": "2026-07-05T02:48:26.950Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:54:23.720Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49c784b49e950b5f6c9596"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214303/d79qwkphfxdajmlkz95h_cntlp5.webp",
+  "descripcion": "Semifinalistas Torneo 2026, 65 Aniversario de Kinal",
+  "idEscenario": {
+    "$oid": "6a4762632aed124e6ab3d3d4"
+  },
+  "position": "3.050 2.150 1.750",
+  "rotation": "0 -120 -1",
+  "createdAt": {
+    "$date": "2026-07-05T02:55:00.926Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:56:10.715Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49c864b49e950b5f6c959b"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214312/gim2jx9piuguptgkv9qg_hdynfj.webp",
+  "descripcion": "Alumno Graduado 2025",
+  "idEscenario": {
+    "$oid": "6a4762632aed124e6ab3d3d4"
+  },
+  "position": "-3.200 1.800 -4.000",
+  "rotation": "0 55 0",
+  "createdAt": {
+    "$date": "2026-07-05T02:58:44.522Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:56:53.330Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49c9cbb49e950b5f6c95c1"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214320/l4frg61cntujuyzi6rs8_dknkxq.webp",
+  "descripcion": "Torneo de Tenis de Mesa, 65 Aniversario de Kinal",
+  "idEscenario": {
+    "$oid": "6a46ebef196bce1887b7de10"
+  },
+  "position": "0.700 2.100 1.650",
+  "rotation": "0 -170 0",
+  "createdAt": {
+    "$date": "2026-07-05T03:04:43.477Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:58:12.647Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49cb06b49e950b5f6c95dd"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214323/tcixb8yqvzugsnmnl5d9_gbrxst.webp",
+  "descripcion": "Proyecto hecho por alumnos de Mecanica para la Expo 2023",
+  "idEscenario": {
+    "$oid": "6a49a18069c92f2864546705"
+  },
+  "position": "-1.600 1.450 0.800",
+  "rotation": "5 -265 1",
+  "createdAt": {
+    "$date": "2026-07-05T03:09:58.302Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T06:00:26.628Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49cc1eb49e950b5f6c95f9"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214299/bbthjrwr5evp5dmoynb7_qmld3r.webp",
+  "descripcion": "Estudiantes de Tecnico superior universitario",
+  "idEscenario": {
+    "$oid": "6a46cd72196bce1887b7da46"
+  },
+  "position": "1.050 1.400 3.050",
+  "rotation": "0 -170 -1",
+  "createdAt": {
+    "$date": "2026-07-05T03:14:38.915Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T06:09:05.075Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49d1acb49e950b5f6c964b"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214308/e8ji1qokdmbmggi1fg0x_mjimao.webp",
+  "descripcion": " Campeon Nacional de Ciencias Naturales en la categoria de Segundo Basico, en el evento promovido por la Universidad de San Carlos de Guatemala",
+  "idEscenario": {
+    "$oid": "6a46090511677ee95cbf1bfe"
+  },
+  "position": "-0.800 1.700 -1.400",
+  "rotation": "0 0 2",
+  "createdAt": {
+    "$date": "2026-07-05T03:38:20.008Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T06:11:56.469Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49d2c7b49e950b5f6c964f"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214324/trxswz1anqmfihrwtovk_t9rjrk.webp",
+  "descripcion": "Clases de Mecanica",
+  "idEscenario": {
+    "$oid": "6a46e0ef196bce1887b7dc7c"
+  },
+  "position": "-1.350 1.500 -2.250",
+  "rotation": "-10 35 2",
+  "createdAt": {
+    "$date": "2026-07-05T03:43:03.578Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T06:01:49.108Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49d381b49e950b5f6c9695"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214326/ufng3tlmo6klg1q6qvub_lzstzj.webp",
+  "descripcion": "Origami y Arte realizado por alumnos de Basicos",
+  "idEscenario": {
+    "$oid": "6a462291c2349d1579328ce2"
+  },
+  "position": "-1.300 1.600 0.400",
+  "rotation": "0 90 0",
+  "createdAt": {
+    "$date": "2026-07-05T03:46:09.622Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T03:46:47.314Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49d452b49e950b5f6c9699"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214317/kgkizvr5gfh2o1zftt8q_d1hvp2.webp",
+  "descripcion": "Arte hecho por alumnos de Basicos",
+  "idEscenario": {
+    "$oid": "6a4715083b069b67bb29b455"
+  },
+  "position": "-1.100 1.700 -2.650",
+  "rotation": "0 15 1",
+  "createdAt": {
+    "$date": "2026-07-05T03:49:38.654Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T06:13:41.007Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49d54eb49e950b5f6c96c7"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214325/tuw8erosox15e8uqf6ma_pkn9nr.webp",
+  "descripcion": "Expo 2017, alumnos de basicos",
+  "idEscenario": {
+    "$oid": "6a461a49c2349d1579328c8a"
+  },
+  "position": "-1.700 1.600 0.100",
+  "rotation": "0 90 0",
+  "createdAt": {
+    "$date": "2026-07-05T03:53:50.793Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T03:54:28.442Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49d69fb49e950b5f6c96cb"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214326/u58wucoqyf1ibtekduev_j974to.webp",
+  "descripcion": "Fundacion Kinal y Honda hacen alianza",
+  "idEscenario": {
+    "$oid": "6a46cb36196bce1887b7d9f3"
+  },
+  "position": "-0.100 2.750 -3.100",
+  "rotation": "0 1 0",
+  "createdAt": {
+    "$date": "2026-07-05T03:59:27.424Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:46:56.337Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49d772b49e950b5f6c96d3"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214311/gdigwi5zsynathh7jine_ubcwii.webp",
+  "descripcion": "Presentación de Motocicletas",
+  "idEscenario": {
+    "$oid": "6a4994bb69c92f286454637d"
+  },
+  "position": "-2.400 2.050 2.350",
+  "rotation": "0 -225 0",
+  "createdAt": {
+    "$date": "2026-07-05T04:02:58.286Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:44:14.265Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49d805b49e950b5f6c96db"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214306/dfpzt6ru9vysdu6iuoka_xrnbsh.webp",
+  "descripcion": "Alumno Acreedores de la Beca Juan Bautista Gutierrez 2025",
+  "idEscenario": {
+    "$oid": "6a4715083b069b67bb29b43c"
+  },
+  "position": "-2.800 2.150 -2.300",
+  "rotation": "0 45 0",
+  "createdAt": {
+    "$date": "2026-07-05T04:05:25.469Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:37:27.963Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49d936b49e950b5f6c9706"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214306/dsaw5naf7peb0qwxt8fb_eeubfs.webp",
+  "descripcion": "Expo 2024 por alumnos de Dibujo Tecnico",
+  "idEscenario": {
+    "$oid": "6a47508aaf6a4cdc86b85e58"
+  },
+  "position": "-3.300 3.000 -0.450",
+  "rotation": "0 80 0",
+  "createdAt": {
+    "$date": "2026-07-05T04:10:30.724Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T06:19:33.239Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49d9bfb49e950b5f6c970b"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214316/j3sldeiimjcpspxanshh_dnkjvc.webp",
+  "descripcion": "Expo 2019 Estudiantes de Dibujo Tecnico",
+  "idEscenario": {
+    "$oid": "6a475436af6a4cdc86b86013"
+  },
+  "position": "-3.900 1.850 -0.850",
+  "rotation": "0 85 0",
+  "createdAt": {
+    "$date": "2026-07-05T04:12:47.931Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:17:50.458Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49da2cb49e950b5f6c9710"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214323/rqocixboxgyxfbygxhqz_wu8owc.webp",
+  "descripcion": "Expo 2019 Maqueta de Fundacion Kinal",
+  "idEscenario": {
+    "$oid": "6a475436af6a4cdc86b86013"
+  },
+  "position": "-0.050 1.700 2.350",
+  "rotation": "0 -180 0",
+  "createdAt": {
+    "$date": "2026-07-05T04:14:36.069Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T06:20:19.658Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49daafb49e950b5f6c9714"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214326/ubrps1mh3kwwevlv6pm4_dnfuqo.webp",
+  "descripcion": "Misa con alumnos de Kinal",
+  "idEscenario": {
+    "$oid": "6a4607cf11677ee95cbf1ba7"
+  },
+  "position": "0.100 1.850 -3.250",
+  "rotation": "0 -5 1",
+  "createdAt": {
+    "$date": "2026-07-05T04:16:47.989Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T06:10:18.403Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49db04b49e950b5f6c9718"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214323/s5oexw937gknmin7mp0b_qb2m21.webp",
+  "descripcion": "Proyecto de Alumnos de Kinal en la Universiad del Valle",
+  "idEscenario": {
+    "$oid": "6a4715083b069b67bb29b45f"
+  },
+  "position": "-2.200 1.800 -1.400",
+  "rotation": "0 65 0",
+  "createdAt": {
+    "$date": "2026-07-05T04:18:12.685Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:48:22.125Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49dc2fb49e950b5f6c974a"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214318/krvyr9qkcy1s8o95dyuv_hpmd0w.webp",
+  "descripcion": "Expo 2017, Proyecto de Informatica",
+  "idEscenario": {
+    "$oid": "6a4621dec2349d1579328cd2"
+  },
+  "position": "-3.550 1.300 0.850",
+  "rotation": "0 105 0",
+  "createdAt": {
+    "$date": "2026-07-05T04:23:11.924Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T06:23:15.589Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49dc90b49e950b5f6c974e"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214317/jrsliajldrqpk2jfscwi_fgkioo.webp",
+  "descripcion": "Expo 2017 de Electronica",
+  "idEscenario": {
+    "$oid": "6a46218bc2349d1579328cca"
+  },
+  "position": "-3.300 1.900 0.800",
+  "rotation": "0 95 0",
+  "createdAt": {
+    "$date": "2026-07-05T04:24:48.069Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T06:15:53.260Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49dd08b49e950b5f6c977c"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214320/njyy0q9zvp15s7ic0la1_jy5hnh.webp",
+  "descripcion": "Expo 2017 Pryectos de Electronica",
+  "idEscenario": {
+    "$oid": "6a497b64e21a80a2ab363506"
+  },
+  "position": "2.300 1.650 -0.550",
+  "rotation": "0 -90 0",
+  "createdAt": {
+    "$date": "2026-07-05T04:26:48.669Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T04:27:16.679Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49dd59b49e950b5f6c97aa"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214320/pmmbvaendyepcaic0pw1_iymr0m.webp",
+  "descripcion": "Exposicion de 2018",
+  "idEscenario": {
+    "$oid": "6a49804ce21a80a2ab3635a4"
+  },
+  "position": "2.600 1.800 -0.500",
+  "rotation": "0 -90 0",
+  "createdAt": {
+    "$date": "2026-07-05T04:28:09.020Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:18:49.364Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49ddefb49e950b5f6c97bc"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214314/is6ans7eacefm5obli8o_vrcpqd.webp",
+  "descripcion": "Alumnos destacados, Reconocimiento del Banco Industrial",
+  "idEscenario": {
+    "$oid": "6a4715083b069b67bb29b44c"
+  },
+  "position": "-1.500 1.900 3.450",
+  "rotation": "0 170 0",
+  "createdAt": {
+    "$date": "2026-07-05T04:30:39.165Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:12:34.710Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49ded5b49e950b5f6c97c6"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214313/io3m0ombyj0rdew4xggj_saedxr.webp",
+  "descripcion": "Medalla de Plata para alumno de Kinal en Arco Recurvo",
+  "idEscenario": {
+    "$oid": "6a4715083b069b67bb29b454"
+  },
+  "position": "-2.900 1.600 0.350",
+  "rotation": "0 90 0",
+  "createdAt": {
+    "$date": "2026-07-05T04:34:29.042Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T04:34:49.502Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a49ea0cb49e950b5f6c99c8"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783214320/p8fdpnrdetaj7pwclgmw_zx8n2z.webp",
+  "descripcion": "Alumnos destacados de Kinal",
+  "idEscenario": {
+    "$oid": "6a475fecfabf8826c0179230"
+  },
+  "position": "2.350 2.200 -0.200",
+  "rotation": "0 -90 0",
+  "createdAt": {
+    "$date": "2026-07-05T05:22:20.865Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-05T05:22:52.781Z"
+  }
+}]

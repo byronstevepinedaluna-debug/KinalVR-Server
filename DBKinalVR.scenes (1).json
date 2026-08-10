@@ -1,0 +1,4235 @@
+[{
+  "_id": {
+    "$oid": "6a4715083b069b67bb29b43c"
+  },
+  "subId": "entrada",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_basicos_1",
+      "position": "-7.750 -0.900 -1.100",
+      "rotation": "5 -280 0"
+    },
+    {
+      "targetSubId": "g_gradas_entrada",
+      "position": "-7.350 -0.900 1.000",
+      "rotation": "10 100 0"
+    },
+    {
+      "targetSubId": "pasillo_diversificado_escaleras_f",
+      "position": "0.100 -0.350 -6.750",
+      "rotation": "10 -5 0"
+    },
+    {
+      "targetSubId": "camino_hacia_parqueo",
+      "position": "0.900 -0.500 3.700",
+      "rotation": "0 -175 0"
+    },
+    {
+      "targetSubId": "capilla_basicos",
+      "position": "-5.060 -0.280 2.770",
+      "rotation": "5 133 0"
+    }
+  ],
+  "coordinacionAngulo": -107,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:05.987Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    67.85,
+    54.65
+  ],
+  "ubicacion": "Primer nivel, entrada",
+  "updatedAt": {
+    "$date": "2026-07-05T05:48:53.813Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783056134/Entrada_z63ddd.jpg"
+},
+{
+  "_id": {
+    "$oid": "6a4715083b069b67bb29b44e"
+  },
+  "subId": "pasillo_basicos_1",
+  "conexiones": [
+    {
+      "targetSubId": "entrada",
+      "position": "-0.250 -0.400 -4.700",
+      "rotation": "5 -5 0"
+    },
+    {
+      "targetSubId": "pasillo_basicos_y_entrada_canchas",
+      "position": "0.650 -0.400 3.850",
+      "rotation": "0 190 0"
+    }
+  ],
+  "coordinacionAngulo": -48,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.000Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    64.99,
+    48.76
+  ],
+  "ubicacion": "Primer nivel, pasillo a básicos",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.000Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783063264/IMG_20260314_041339_00_merged_nd2ei1.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4715083b069b67bb29b44f"
+  },
+  "subId": "pasillo_basicos_y_entrada_canchas",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_basicos_1",
+      "position": "-1.450 -0.400 4.250",
+      "rotation": "0 160 0"
+    },
+    {
+      "targetSubId": "piso1-piso2",
+      "position": "3.600 -0.400 2.200",
+      "rotation": "0 -100 0"
+    },
+    {
+      "targetSubId": "pasillo_basicos_entrada_patio",
+      "position": "0.150 -0.400 -3.750",
+      "rotation": "0 5 0"
+    },
+    {
+      "targetSubId": "patio-sillas",
+      "position": "3.700 -0.400 -1.000",
+      "rotation": "0 -85 0"
+    }
+  ],
+  "coordinacionAngulo": 110,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.002Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    62.48,
+    46.95
+  ],
+  "ubicacion": "Primer nivel, pasillo a básicos, entrada a las canchas",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.002Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783063515/IMG_20260314_042014_00_merged_kocelc.webp"
+},
+{
+  "_id": {
+    "$oid": "6a1fb75bd2e013fc7b9930fe"
+  },
+  "subId": "pasillo_basicos_entrada_patio",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_basicos_y_entrada_canchas",
+      "position": "-0.600 -0.400 4.600",
+      "rotation": "5 165 0"
+    },
+    {
+      "targetSubId": "afuera-h12",
+      "position": "-0.200 -0.400 -4.150",
+      "rotation": "5 0 0"
+    },
+    {
+      "targetSubId": "patio-basicos-2",
+      "position": "2.950 -0.400 0.250",
+      "rotation": "0 -95 0"
+    },
+    {
+      "targetSubId": "electronica_basicos",
+      "position": "-1.500 0.000 -2.000",
+      "rotation": "0 60 0"
+    }
+  ],
+  "coordinacionAngulo": 106,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.003Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    58.49,
+    46.73
+  ],
+  "ubicacion": "Primer nivel, pasillo a básicos, entrada al patio",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.003Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783063648/IMG_20260314_042142_00_merged_gsizms.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4715083b069b67bb29b453"
+  },
+  "subId": "patio_basicos_3",
+  "conexiones": [
+    {
+      "targetSubId": "escaleras-h14",
+      "position": "1.950 -0.050 -3.250",
+      "rotation": "0 -30 0"
+    },
+    {
+      "targetSubId": "puerta_parqueo_canchas",
+      "position": "3.850 -0.400 2.600",
+      "rotation": "0 245 0"
+    },
+    {
+      "targetSubId": "patio-basicos-2",
+      "position": "-1.500 0.000 -2.600",
+      "rotation": "0 35 0"
+    },
+    {
+      "targetSubId": "patio-canchas-basicos-4",
+      "position": "-3.000 0.000 -0.800",
+      "rotation": "0 65 0"
+    }
+  ],
+  "coordinacionAngulo": -21,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.004Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    53.31,
+    34.2
+  ],
+  "ubicacion": "Primer nivel, patio de básicos, salida a las canchas",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.004Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783211563/IMG_20260314_043741_00_merged_khlwpd.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4715083b069b67bb29b454"
+  },
+  "subId": "g_gradas_entrada",
+  "conexiones": [
+    {
+      "targetSubId": "entrada",
+      "position": "0.500 -0.400 -3.750",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "g_laboratorio_basicos",
+      "position": "0.350 -0.400 2.800",
+      "rotation": "0 -175 0"
+    },
+    {
+      "targetSubId": "g_entrada_2",
+      "position": "-2.050 0.000 -2.700",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": -51,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.005Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    64.16,
+    48.86
+  ],
+  "ubicacion": "Segundo nivel, edificio G, gradas de la entrada",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.005Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783144597/IMG_20260314_070849_00_merged_app1rh.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4715083b069b67bb29b455"
+  },
+  "subId": "g_laboratorio_basicos",
+  "conexiones": [
+    {
+      "targetSubId": "g_gradas_entrada",
+      "position": "-2.100 -0.750 3.250",
+      "rotation": "10 -215 0"
+    },
+    {
+      "targetSubId": "h22-baños",
+      "position": "0.900 0.000 -4.000",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "laboratorio-g21",
+      "position": "-3.850 -0.400 -2.950",
+      "rotation": "0 45 0"
+    },
+    {
+      "targetSubId": "pasillo-g24",
+      "position": "3.000 0.000 -2.900",
+      "rotation": "0 -75 0"
+    },
+    {
+      "targetSubId": "escalera-piso2-piso3",
+      "position": "3.800 0.000 -0.050",
+      "rotation": "10 265 0"
+    },
+    {
+      "targetSubId": "piso1-piso2",
+      "position": "3.250 0.000 2.100",
+      "rotation": "0 255 0"
+    }
+  ],
+  "coordinacionAngulo": 101,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.006Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    62.76,
+    47.31
+  ],
+  "ubicacion": "Segundo nivel, edificio G, laboratorio de básicos",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.006Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783205666/IMG_20260315_071413_00_merged_pphqpq.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4715083b069b67bb29b44a"
+  },
+  "subId": "pasillo_diversificado_escaleras_f",
+  "conexiones": [
+    {
+      "targetSubId": "f_pasillo_1",
+      "position": "-3.550 0.400 -0.150",
+      "rotation": "15 85 0"
+    },
+    {
+      "targetSubId": "entrada",
+      "position": "-0.350 -0.400 3.050",
+      "rotation": "0 170 0"
+    },
+    {
+      "targetSubId": "pasillo_salonesI_diversificado",
+      "position": "0.450 -0.400 -3.850",
+      "rotation": "5 -10 0"
+    }
+  ],
+  "coordinacionAngulo": -100,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.007Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    71.86,
+    53.03
+  ],
+  "ubicacion": "Primer nivel, pasillo a diversificado, escaleras al edificio F",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.007Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783066107/IMG_20260315_065434_00_merged_jbdomn.webp"
+},
+{
+  "_id": {
+    "$oid": "6a1fbc7fd2e013fc7b993133"
+  },
+  "subId": "f_pasillo_1",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_diversificado_escaleras_f",
+      "position": "-0.150 -0.400 -2.500",
+      "rotation": "0 10 0"
+    },
+    {
+      "targetSubId": "f_pasillo_g",
+      "position": "-3.800 -0.400 0.483",
+      "rotation": "0 100 0"
+    },
+    {
+      "targetSubId": "salon-b22",
+      "position": "2.900 -0.400 -1.600",
+      "rotation": "0 5 0"
+    },
+    {
+      "targetSubId": "salon-b21",
+      "position": "2.800 -0.400 0.800",
+      "rotation": "0 200 0"
+    }
+  ],
+  "coordinacionAngulo": -168,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.008Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    73.03,
+    52.81
+  ],
+  "ubicacion": "Segundo nivel, edificio F",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.008Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783148034/IMG_20260316_032609_00_merged_hgfm52.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4715083b069b67bb29b44c"
+  },
+  "subId": "f_pasillo_g",
+  "conexiones": [
+    {
+      "targetSubId": "f_pasillo_1",
+      "position": "3.350 -0.400 2.050",
+      "rotation": "0 -135 0"
+    },
+    {
+      "targetSubId": "g_entrada_2",
+      "position": "0.00 -0.58 -3.87",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": 152,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.009Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    69.14,
+    52.91
+  ],
+  "ubicacion": "Segundo nivel, edificio F, pasillo a edificio G",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.009Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783148195/IMG_20260316_031853_00_merged_boxq7w.webp"
+},
+{
+  "_id": {
+    "$oid": "6a461533c2349d1579328c6a"
+  },
+  "subId": "afuera-h12",
+  "conexiones": [
+    {
+      "targetSubId": "escaleras-h14",
+      "position": "-0.150 0.000 -3.300",
+      "rotation": "0 5 0"
+    },
+    {
+      "targetSubId": "pasillo_basicos_entrada_patio",
+      "position": "2.950 -0.400 0.600",
+      "rotation": "5 -105 0"
+    },
+    {
+      "targetSubId": "mecanica_basicos_h12",
+      "position": "-2.500 -0.600 -1.430",
+      "rotation": "0 77 0"
+    }
+  ],
+  "coordinacionAngulo": 169,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.011Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    56.97,
+    47.31
+  ],
+  "ubicacion": "Afuera de H12",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.011Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783142644/IMG_20260226_070842_00_031_PureShot_giavzv.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4615bcc2349d1579328c6e"
+  },
+  "subId": "escaleras-h14",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-h12",
+      "position": "2.850 0.000 -0.300",
+      "rotation": "0 -85 0"
+    },
+    {
+      "targetSubId": "escalera-h24-h14",
+      "position": "0 0 -2",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "patio_basicos_3",
+      "position": "-2.750 0.000 -0.200",
+      "rotation": "0 85 0"
+    }
+  ],
+  "coordinacionAngulo": -121,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.012Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    55.17,
+    43
+  ],
+  "ubicacion": "Escaleras cerca del patio (H14)",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.012Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783142510/IMG_20260226_070755_00_030_PureShot_tu1lqm.webp"
+},
+{
+  "_id": {
+    "$oid": "6a461837c2349d1579328c72"
+  },
+  "subId": "piso1-piso2",
+  "conexiones": [
+    {
+      "targetSubId": "g_laboratorio_basicos",
+      "position": "-1.650 0.000 -3.050",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "pasillo_basicos_y_entrada_canchas",
+      "position": "1.100 -0.650 -2.500",
+      "rotation": "-5 0 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.013Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    0,
+    0
+  ],
+  "ubicacion": "Escaleras cerca de G21, piso 2 a 1",
+  "updatedAt": {
+    "$date": "2026-07-05T05:55:07.339Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783145066/IMG_20260314_070953_00_merged_fbpgze.webp"
+},
+{
+  "_id": {
+    "$oid": "6a461910c2349d1579328c76"
+  },
+  "subId": "afuera-G25",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo-g24",
+      "position": "2.200 0.000 -0.100",
+      "rotation": "0 -90 0"
+    }
+  ],
+  "coordinacionAngulo": -90,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.014Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    62.54,
+    40.25
+  ],
+  "ubicacion": "Foto afuera de G25, vista al patio",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.014Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783146644/IMG_20260314_071217_00_merged_kuqs8s.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4619c9c2349d1579328c82"
+  },
+  "subId": "afuera-g42",
+  "conexiones": [
+    {
+      "targetSubId": "cuarto nivel h",
+      "position": "3.450 0.000 0.150",
+      "rotation": "0 -80 0"
+    }
+  ],
+  "coordinacionAngulo": -90,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.014Z"
+  },
+  "nivel": "CUARTO NIVEL",
+  "posicion": [
+    62.28,
+    41.91
+  ],
+  "ubicacion": "Afuera de g42, vista al patio",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.014Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783208805/IMG_20260314_071948_00_merged_ehv4lk.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4619fac2349d1579328c86"
+  },
+  "subId": "afuera-h22",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-h23-h27",
+      "position": "0.200 0.000 -2.450",
+      "rotation": "0 -5 0"
+    },
+    {
+      "targetSubId": "h22-baños",
+      "position": "2.000 -0.100 0.200",
+      "rotation": "0 235 0"
+    },
+    {
+      "targetSubId": "electricidad basicos segundo nivel",
+      "position": "-1.32 -0.01 -2.04",
+      "rotation": "0 78 0"
+    }
+  ],
+  "coordinacionAngulo": 145,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.015Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    56.97,
+    46.79
+  ],
+  "ubicacion": "Afuera de h22, intersección entre pasillos",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.015Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dsvdzokcg/image/upload/v1783059728/Afuera_h22_obapwq.webp"
+},
+{
+  "_id": {
+    "$oid": "6a461a49c2349d1579328c8a"
+  },
+  "subId": "afuera-h23-h27",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-h22",
+      "position": "0.000 -0.400 2.800",
+      "rotation": "0 -180 0"
+    },
+    {
+      "targetSubId": "afuera-h24",
+      "position": "-0.100 -0.400 -3.150",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": 157,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.016Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    55.73,
+    44.09
+  ],
+  "ubicacion": "Afuera del h23 y el h27",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.016Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783144436/IMG_20260226_070532_00_028_PureShot_bzwbqq.webp"
+},
+{
+  "_id": {
+    "$oid": "6a461aa2c2349d1579328c8e"
+  },
+  "subId": "afuera-h24",
+  "conexiones": [
+    {
+      "targetSubId": "escalera-h24-h14",
+      "position": "-0.950 -0.200 -2.200",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "escalera-h24-h34",
+      "position": "2.500 -0.200 -2.400",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "afuera-h23-h27",
+      "position": "2.650 -0.100 -0.350",
+      "rotation": "0 -90 0"
+    }
+  ],
+  "coordinacionAngulo": -122,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.017Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    55.29,
+    41.91
+  ],
+  "ubicacion": "Afuera de h24 vista a escalera",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.017Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783144159/IMG_20260314_072108_00_merged_cb7igj.webp"
+},
+{
+  "_id": {
+    "$oid": "6a461aefc2349d1579328c92"
+  },
+  "subId": "afuera-h32",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-h34",
+      "position": "0.000 -0.400 -3.500",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "h32-baños",
+      "position": "2.600 -0.400 1.550",
+      "rotation": "0 245 0"
+    }
+  ],
+  "coordinacionAngulo": 143,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.017Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    56.6,
+    46.73
+  ],
+  "ubicacion": "Afuera de h32, intersección entre pasillos",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.017Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783143139/IMG_20260314_071500_00_merged_mmgai2.webp"
+},
+{
+  "_id": {
+    "$oid": "6a461bd6c2349d1579328c96"
+  },
+  "subId": "afuera-h34",
+  "conexiones": [
+    {
+      "targetSubId": "escalera-h24-h34",
+      "position": "-1.150 -0.150 -2.000",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "escalera-h42-h34",
+      "position": "2.150 -0.150 -2.000",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "afuera-h32",
+      "position": "2.300 0.000 0.150",
+      "rotation": "0 260 0"
+    }
+  ],
+  "coordinacionAngulo": -118,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.018Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    55.12,
+    42.3
+  ],
+  "ubicacion": "Afuera de h34, vista a escaleras",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.018Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783142982/IMG_20260314_071525_00_merged_zfb8dp.webp"
+},
+{
+  "_id": {
+    "$oid": "6a461c4dc2349d1579328c9a"
+  },
+  "subId": "afuera-h41",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-h42",
+      "position": "0.100 -0.100 2.050",
+      "rotation": "0 -180 0"
+    }
+  ],
+  "coordinacionAngulo": -35,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.019Z"
+  },
+  "nivel": "CUARTO NIVEL",
+  "posicion": [
+    56.17,
+    44.93
+  ],
+  "ubicacion": "Afuera de h41-h45",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.019Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783143926/IMG_20260314_071718_00_merged_gsmu4f.webp"
+},
+{
+  "_id": {
+    "$oid": "6a461cb7c2349d1579328c9e"
+  },
+  "subId": "afuera-h42",
+  "conexiones": [
+    {
+      "targetSubId": "escalera-h42-h34",
+      "position": "-1.650 -0.400 0.350",
+      "rotation": "-15 85 0"
+    },
+    {
+      "targetSubId": "afuera-h41",
+      "position": "0.350 -0.350 -2.850",
+      "rotation": "0 -5 0"
+    }
+  ],
+  "coordinacionAngulo": -31,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.020Z"
+  },
+  "nivel": "CUARTO NIVEL",
+  "posicion": [
+    55.12,
+    42.03
+  ],
+  "ubicacion": "Afuera de h42, vista a escalera",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.020Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783143836/IMG_20260314_071619_00_merged_i9czq3.webp"
+},
+{
+  "_id": {
+    "$oid": "6a461ec5c2349d1579328caa"
+  },
+  "subId": "entrada-piso3",
+  "conexiones": [],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.020Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    0,
+    0
+  ],
+  "ubicacion": "Entrada a piso 3 en las escaleras",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.020Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783209608/IMG_20260314_071301_00_merged_cllgxn.webp"
+},
+{
+  "_id": {
+    "$oid": "6a461f4fc2349d1579328cb2"
+  },
+  "subId": "escalera-h24-h14",
+  "conexiones": [
+    {
+      "targetSubId": "escaleras-h14",
+      "position": "-1.200 -0.200 -2.100",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "afuera-h24",
+      "position": "2.000 -0.200 -2.000",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": 60,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.021Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    56.68,
+    40.77
+  ],
+  "ubicacion": "Escalera de h24 a h14, cerca del patio",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.021Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783142820/IMG_20260314_044447_00_merged_ni9gqk.webp"
+},
+{
+  "_id": {
+    "$oid": "6a461f9fc2349d1579328cb6"
+  },
+  "subId": "escalera-h24-h34",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-h24",
+      "position": "-1.050 -0.200 -2.000",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "afuera-h34",
+      "position": "1.900 -0.200 -2.050",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": 60,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.022Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    56.69,
+    41.34
+  ],
+  "ubicacion": "Escalera de h24 a h34",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.022Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783144039/IMG_20260314_071552_00_merged_e6govr.webp"
+},
+{
+  "_id": {
+    "$oid": "6a461fdfc2349d1579328cba"
+  },
+  "subId": "escalera-h42-h34",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-h42",
+      "position": "1.900 -0.100 -2.050",
+      "rotation": "20 0 0"
+    },
+    {
+      "targetSubId": "afuera-h34",
+      "position": "-1.750 -0.550 -2.150",
+      "rotation": "-15 0 0"
+    }
+  ],
+  "coordinacionAngulo": 60,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.023Z"
+  },
+  "nivel": "CUARTO NIVEL",
+  "posicion": [
+    56.87,
+    41.22
+  ],
+  "ubicacion": "Escalera de h42 al h34",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.023Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783143670/IMG_20260314_071552_00_merged_ppj47p.webp"
+},
+{
+  "_id": {
+    "$oid": "6a462142c2349d1579328cc6"
+  },
+  "subId": "escalera-piso2-piso3",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_h_baños",
+      "position": "-1.250 0.600 -3.000",
+      "rotation": "25 5 0"
+    },
+    {
+      "targetSubId": "g_laboratorio_basicos",
+      "position": "1.450 -1.200 -2.950",
+      "rotation": "-10 0 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.024Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    63.33,
+    43.91
+  ],
+  "ubicacion": "Escaleras del piso 2 al piso 3",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.024Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783146702/IMG_20260314_071050_00_merged_fmkmca.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46218bc2349d1579328cca"
+  },
+  "subId": "h22-baños",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-h22",
+      "position": "-3.40 -0.40 0.26",
+      "rotation": "0 -260 0"
+    },
+    {
+      "targetSubId": "g_laboratorio_basicos",
+      "position": "4.18 -0.37 0.13",
+      "rotation": "0 -92 0"
+    }
+  ],
+  "coordinacionAngulo": 163,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.024Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    58.59,
+    46.27
+  ],
+  "ubicacion": "Pasillo del h22 hasta los baños",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.024Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783205952/IMG_20260314_071433_00_merged_gntw0k.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4621dec2349d1579328cd2"
+  },
+  "subId": "h32-baños",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-h32",
+      "position": "-3.350 -0.400 0.050",
+      "rotation": "0 90 0"
+    },
+    {
+      "targetSubId": "pasillo_h_baños",
+      "position": "3.850 -0.400 0.150",
+      "rotation": "0 260 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.025Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    58.18,
+    46.36
+  ],
+  "ubicacion": "Pasillo del h32 a los baños",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.025Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783143396/IMG_20260314_071433_00_merged_ftukgj.webp"
+},
+{
+  "_id": {
+    "$oid": "6a462255c2349d1579328cda"
+  },
+  "subId": "laboratorio-g21",
+  "conexiones": [
+    {
+      "targetSubId": "g_laboratorio_basicos",
+      "position": "3.800 -0.400 1.400",
+      "rotation": "0 185 0"
+    }
+  ],
+  "coordinacionAngulo": 104,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.026Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    60.79,
+    51.15
+  ],
+  "ubicacion": "Laboratorio de Biología G21",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.026Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783144983/IMG_20260314_055716_00_merged_ic5uyk.webp"
+},
+{
+  "_id": {
+    "$oid": "6a462291c2349d1579328ce2"
+  },
+  "subId": "pasillo-g24",
+  "conexiones": [
+    {
+      "targetSubId": "g_laboratorio_basicos",
+      "position": "-0.100 0.000 1.500",
+      "rotation": "0 -185 0"
+    },
+    {
+      "targetSubId": "afuera-G25",
+      "position": "-0.150 0.000 -2.000",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.027Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    62.47,
+    44.92
+  ],
+  "ubicacion": "Pasillo afuera del G24",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.027Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783146628/IMG_20260314_071126_00_merged_bjbqwk.webp"
+},
+{
+  "_id": {
+    "$oid": "6a462368c2349d1579328cea"
+  },
+  "subId": "patio-basicos-2",
+  "conexiones": [
+    {
+      "targetSubId": "patio-canchas-basicos-4",
+      "position": "1.450 -0.400 -2.200",
+      "rotation": "0 -40 0"
+    },
+    {
+      "targetSubId": "pasillo_basicos_entrada_patio",
+      "position": "-0.500 -0.400 3.000",
+      "rotation": "0 170 0"
+    },
+    {
+      "targetSubId": "patio_basicos_3",
+      "position": "-2.450 0.000 -2.100",
+      "rotation": "0 50 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.028Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    58.19,
+    39.68
+  ],
+  "ubicacion": "Patio de basicos \"en medio\" 2",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.028Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783149389/IMG_20260314_042509_00_merged_fjrkif.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4623b4c2349d1579328cf2"
+  },
+  "subId": "patio-canchas-basicos-4",
+  "conexiones": [
+    {
+      "targetSubId": "patio-basicos-2",
+      "position": "1.100 -0.400 -2.550",
+      "rotation": "0 -25 0"
+    },
+    {
+      "targetSubId": "patio-patiobasicos",
+      "position": "-2.350 -0.400 0.050",
+      "rotation": "0 90 0"
+    },
+    {
+      "targetSubId": "patio_basicos_3",
+      "position": "2.450 0.000 -0.550",
+      "rotation": "0 -75 0"
+    }
+  ],
+  "coordinacionAngulo": 19,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.028Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    60.43,
+    33.34
+  ],
+  "ubicacion": "Patio basicos entrada a canchas",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.028Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783149318/IMG_20260314_043208_00_merged_ssgwqx.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4715083b069b67bb29b45e"
+  },
+  "subId": "pasillo_diversificado_1",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_diversificado_2",
+      "position": "0.250 -0.450 -4.700",
+      "rotation": "15 0 0"
+    },
+    {
+      "targetSubId": "pasillo_salonesI_diversificado",
+      "position": "0.000 -0.300 3.100",
+      "rotation": "0 -185 0"
+    }
+  ],
+  "coordinacionAngulo": -96,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.029Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    76.82,
+    53.28
+  ],
+  "ubicacion": "Primer nivel, pasillo a diversificado",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.029Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1782969118/IMG_20260313_233409_00_merged_b98axo.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4715083b069b67bb29b45f"
+  },
+  "subId": "pasillo_diversificado_2",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_diversificado_1",
+      "position": "-0.800 -0.400 3.600",
+      "rotation": "0 -190 0"
+    },
+    {
+      "targetSubId": "pasillo_dos_auditorio_diversificado",
+      "position": "4.200 -0.400 -0.450",
+      "rotation": "0 -95 0"
+    },
+    {
+      "targetSubId": "pasillo_cafeteria_mesas_lado_escaleras",
+      "position": "-5.150 -0.400 -0.500",
+      "rotation": "5 90 0"
+    },
+    {
+      "targetSubId": "cafeteria",
+      "position": "-0.300 -0.400 -4.700",
+      "rotation": "5 -5 0"
+    }
+  ],
+  "coordinacionAngulo": -100,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.030Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    80.67,
+    52.78
+  ],
+  "ubicacion": "Primer nivel, pasillo a diversificado",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.030Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783065505/IMG_20260315_070157_00_merged_xr7nfn.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4715083b069b67bb29b460"
+  },
+  "subId": "pasillo_salonesI_diversificado",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_diversificado_escaleras_f",
+      "position": "-0.300 -0.350 3.150",
+      "rotation": "0 -185 0"
+    },
+    {
+      "targetSubId": "pasillo_diversificado_1",
+      "position": "0.150 -0.250 -3.100",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "salon_b3_pasillo_1_diversificado",
+      "position": "-2.250 -0.400 -0.900",
+      "rotation": "0 90 0"
+    },
+    {
+      "targetSubId": "salon_b2_pasillo_1_diversificado",
+      "position": "2.600 -0.400 0.200",
+      "rotation": "0 -90 0"
+    }
+  ],
+  "coordinacionAngulo": -96,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.031Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    74.56,
+    53.03
+  ],
+  "ubicacion": "Pasillo salones I, camino a diversificado",
+  "updatedAt": {
+    "$date": "2026-07-05T05:53:44.056Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1782971735/IMG_20260313_233028_00_merged_qkla0q.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4603b711677ee95cbf19f4"
+  },
+  "subId": "pasillo_dos_auditorio_diversificado",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_diversificado_2",
+      "position": "3.300 -0.200 0.050",
+      "rotation": "5 -90 0"
+    },
+    {
+      "targetSubId": "auditorio_diversificado",
+      "position": "0.000 -0.250 -2.850",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "pasillo_tres_secretaria",
+      "position": "-2.900 -0.250 -0.100",
+      "rotation": "0 -270 0"
+    }
+  ],
+  "coordinacionAngulo": 90,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.031Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    80.77,
+    59.12
+  ],
+  "ubicacion": "Pasillos dos, conexion auditorio diversificado y cafeteria",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.031Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1782973439/IMG_20260314_002808_00_merged_hru3se.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4604e011677ee95cbf1a81"
+  },
+  "subId": "auditorio_diversificado",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_dos_auditorio_diversificado",
+      "position": "0.250 -0.750 4.200",
+      "rotation": "0 180 0"
+    }
+  ],
+  "coordinacionAngulo": 92,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.032Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    77.92,
+    58.97
+  ],
+  "ubicacion": "pasillo_dos_auditorio_diversidicado",
+  "updatedAt": {
+    "$date": "2026-07-05T05:53:04.918Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1782973907/IMG_20260314_003108_00_merged_guylqo.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4606a011677ee95cbf1b57"
+  },
+  "subId": "pasillo_tres_secretaria",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_tres_capilla",
+      "position": "0.100 -0.250 -3.200",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "pasillo_dos_auditorio_diversificado",
+      "position": "-2.700 -0.200 0.250",
+      "rotation": "0 -265 0"
+    }
+  ],
+  "coordinacionAngulo": -88,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.033Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    80.77,
+    63
+  ],
+  "ubicacion": "Pasillo Tres, conexion secretaria y pasillo dos ",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.033Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1782974121/IMG_20260314_003402_00_merged_nfyxfn.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4607cf11677ee95cbf1ba7"
+  },
+  "subId": "pasillo_tres_capilla",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_tres_secretaria",
+      "position": "-3.100 -0.400 -0.250",
+      "rotation": "0 -270 0"
+    },
+    {
+      "targetSubId": "sala_de_espera",
+      "position": "-0.050 -0.400 2.500",
+      "rotation": "0 175 0"
+    },
+    {
+      "targetSubId": "salida_dos",
+      "position": "-1.800 -0.400 1.850",
+      "rotation": "0 140 0"
+    },
+    {
+      "targetSubId": "capilla_diversificado",
+      "position": "0.100 -0.400 -4.050",
+      "rotation": "5 0 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.033Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    83.72,
+    63.15
+  ],
+  "ubicacion": "pasillo tres conexion capilla con secreteria",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.033Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1782974419/IMG_20260314_003634_00_merged_xswube.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46090511677ee95cbf1bfe"
+  },
+  "subId": "salida_dos",
+  "conexiones": [
+    {
+      "targetSubId": "sala_de_espera",
+      "position": "-1.300 -0.400 2.850",
+      "rotation": "0 155 0"
+    },
+    {
+      "targetSubId": "pasillo_tres_capilla",
+      "position": "2.550 -0.400 2.700",
+      "rotation": "0 225 0"
+    },
+    {
+      "targetSubId": "pasillo_tres_secretaria",
+      "position": "3.300 -0.400 -1.350",
+      "rotation": "5 -55 0"
+    },
+    {
+      "targetSubId": "entrada_dos",
+      "position": "-2.900 -0.400 -0.100",
+      "rotation": "0 85 0"
+    }
+  ],
+  "coordinacionAngulo": 92,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.034Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    82.71,
+    64.73
+  ],
+  "ubicacion": "salida dos al lado de secretaria",
+  "updatedAt": {
+    "$date": "2026-07-05T05:52:27.919Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783064822/IMG_20260315_070335_00_merged_e4whk0.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4715083b069b67bb29b466"
+  },
+  "subId": "sala_de_espera",
+  "conexiones": [
+    {
+      "targetSubId": "salida_dos",
+      "position": "2.100 -0.200 0.100",
+      "rotation": "0 -90 0"
+    },
+    {
+      "targetSubId": "pasillo_tres_capilla",
+      "position": "-0.100 -0.200 2.200",
+      "rotation": "0 180 0"
+    },
+    {
+      "targetSubId": "pasillo_tres_secretaria",
+      "position": "1.500 -0.200 1.400",
+      "rotation": "0 235 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.035Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    83.93,
+    65.02
+  ],
+  "ubicacion": "sala de espera al lado de secretaria",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.035Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1782974784/IMG_20260314_004349_00_merged_hlggcq.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4715083b069b67bb29b467"
+  },
+  "subId": "entrada_dos",
+  "conexiones": [
+    {
+      "targetSubId": "salida_dos",
+      "position": "0.200 -0.200 -3.700",
+      "rotation": "10 0 0"
+    },
+    {
+      "targetSubId": "camino_entrada_dos",
+      "position": "-4.850 -0.400 -0.100",
+      "rotation": "10 90 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.036Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    82.71,
+    67.04
+  ],
+  "ubicacion": "entrada por secretaria",
+  "updatedAt": {
+    "$date": "2026-07-05T05:52:04.718Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1782976008/IMG_20260314_004748_00_merged_txrvbp.webp"
+},
+{
+  "_id": {
+    "$oid": "6a460eb311677ee95cbf21d5"
+  },
+  "subId": "camino_entrada_dos",
+  "conexiones": [
+    {
+      "targetSubId": "entrada_dos",
+      "position": "4.250 -0.300 -0.350",
+      "rotation": "10 -90 0"
+    },
+    {
+      "targetSubId": "entrada_peatonal",
+      "position": "-3.100 -0.200 0.000",
+      "rotation": "0 -270 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.036Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    74.36,
+    66.75
+  ],
+  "ubicacion": "Camino hacia la entrada numero dos",
+  "updatedAt": {
+    "$date": "2026-07-05T05:51:50.505Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1782976193/IMG_20260314_004908_00_merged_frd0yg.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46ca8e196bce1887b7d9b9"
+  },
+  "subId": "pasillo_salones_mecanica",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_cafeteria_mesas_lado_escaleras",
+      "position": "3.550 -0.400 0.000",
+      "rotation": "0 265 0"
+    },
+    {
+      "targetSubId": "salon_mecanica_c12",
+      "position": "-0.300 -1.150 3.850",
+      "rotation": "0 180 0"
+    },
+    {
+      "targetSubId": "entreda_dos_mecanica",
+      "position": "-4.300 -0.950 0.000",
+      "rotation": "0 -265 0"
+    },
+    {
+      "targetSubId": "taller_mecanica_lado_a",
+      "position": "1.000 -1.200 -3.850",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": -92,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.037Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    81.59,
+    45.08
+  ],
+  "ubicacion": "Primer Nivel Pasillo frente a salones de Mecanica",
+  "updatedAt": {
+    "$date": "2026-07-05T06:04:31.642Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783024287/IMG_20260314_011259_00_merged_cxj6ae.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46cb36196bce1887b7d9f3"
+  },
+  "subId": "taller_mecanica",
+  "conexiones": [
+    {
+      "targetSubId": "entrada_taller_mecanica",
+      "position": "0.000 -0.500 -3.050",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "entreda_dos_mecanica",
+      "position": "0.600 -0.800 4.650",
+      "rotation": "0 -180 0"
+    }
+  ],
+  "coordinacionAngulo": -172,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.038Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    81.49,
+    39.39
+  ],
+  "ubicacion": "Primer Nivel Taller de Mecanica",
+  "updatedAt": {
+    "$date": "2026-07-05T06:03:46.022Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783023562/IMG_20260314_011954_00_merged_xdywwd.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46ccd5196bce1887b7da3c"
+  },
+  "subId": "entrada_taller_mecanica",
+  "conexiones": [
+    {
+      "targetSubId": "taller_mecanica_lado_izquierdo",
+      "position": "3.500 0.100 0.400",
+      "rotation": "0 -90 0"
+    },
+    {
+      "targetSubId": "mecanica_lado_derecho",
+      "position": "-2.700 0.100 0.250",
+      "rotation": "0 95 0"
+    },
+    {
+      "targetSubId": "taller_mecanica",
+      "position": "0.150 0.150 -4.450",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.039Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    81.55,
+    36.2
+  ],
+  "ubicacion": "Primer Nivel  Entrada Taller Mecanica",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.039Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783024726/IMG_20260314_011728_00_merged_ygq42y.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46cd11196bce1887b7da40"
+  },
+  "subId": "taller_mecanica_lado_izquierdo",
+  "conexiones": [
+    {
+      "targetSubId": "entrada_taller_mecanica",
+      "position": "-0.850 0.150 3.600",
+      "rotation": "0 170 0"
+    }
+  ],
+  "coordinacionAngulo": 92,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.039Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    79.55,
+    35.97
+  ],
+  "ubicacion": "Primer Nivel Taller Mecanica Lado Derecho",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.039Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783024731/IMG_20260314_011801_00_merged_fr2ifk.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46cd72196bce1887b7da46"
+  },
+  "subId": "mecanica_lado_derecho",
+  "conexiones": [
+    {
+      "targetSubId": "taller_mecanica_lado_edificio_i",
+      "position": "3.450 0.500 -1.100",
+      "rotation": "0 -80 0"
+    },
+    {
+      "targetSubId": "entrada_taller_mecanica",
+      "position": "-4.400 0.500 1.750",
+      "rotation": "0 105 0"
+    }
+  ],
+  "coordinacionAngulo": -161,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.040Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    83.83,
+    36.39
+  ],
+  "ubicacion": "Primer Nivel Taller Mecanica Lado Derecho",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.040Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783024737/IMG_20260314_011848_00_merged_vqjn6y.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46dff5196bce1887b7dc30"
+  },
+  "subId": "taller-mecanica-lado-i",
+  "conexiones": [
+    {
+      "targetSubId": "taller_mecanica_lado_edificio_i",
+      "position": "4.700 0.100 -0.400",
+      "rotation": "0 -90 0"
+    },
+    {
+      "targetSubId": "taller_mecanica-lado-b",
+      "position": "0.200 0.500 -5.800",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": 88,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.041Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    88,
+    42.7
+  ],
+  "ubicacion": "Primer nivel taller de mecanica lado del edificio i",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.041Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783023562/IMG_20260314_022432_00_merged_azairj.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46e0ef196bce1887b7dc7c"
+  },
+  "subId": "taller_mecanica_lado_edificio_i",
+  "conexiones": [
+    {
+      "targetSubId": "taller-mecanica-lado-i",
+      "position": "0.350 0.500 -5.500",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "mecanica_lado_derecho",
+      "position": "2.400 0.000 3.050",
+      "rotation": "0 -110 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.041Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    87.69,
+    37.08
+  ],
+  "ubicacion": "Primer Nivel Taller de Mecanica lado del edificio i",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.041Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783023562/IMG_20260314_022331_00_merged_fuia5v.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46e65d196bce1887b7dda8"
+  },
+  "subId": "taller_mecanica-lado-b",
+  "conexiones": [
+    {
+      "targetSubId": "taller-mecanica-lado-i",
+      "position": "-0.700 -0.400 3.600",
+      "rotation": "0 165 0"
+    },
+    {
+      "targetSubId": "taller_mecanica_lado_a",
+      "position": "-2.73 -0.01 -0.87",
+      "rotation": "0 75 0"
+    },
+    {
+      "targetSubId": "entreda_dos_mecanica",
+      "position": "0.81 0.02 -3.84",
+      "rotation": "0 -3 0"
+    }
+  ],
+  "coordinacionAngulo": 92,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.043Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    83.69,
+    42.4
+  ],
+  "ubicacion": "Primer Nivel Salon de Mecanica lado b",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.043Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783023563/IMG_20260314_023125_00_merged_awwbgh.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46ebef196bce1887b7de10"
+  },
+  "subId": "pasillo_cafeteria_mesas_lado_escaleras",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_diversificado_2",
+      "position": "0.700 0.500 -3.850",
+      "rotation": "0 5 0"
+    },
+    {
+      "targetSubId": "pasillo_salones_mecanica",
+      "position": "-1.650 0.000 2.750",
+      "rotation": "0 165 0"
+    },
+    {
+      "targetSubId": "bancas_afuera_cafeteria",
+      "position": "-3.450 -0.400 0.600",
+      "rotation": "0 100 0"
+    },
+    {
+      "targetSubId": "entrada-patio",
+      "position": "3.750 -0.400 -2.350",
+      "rotation": "0 -85 0"
+    },
+    {
+      "targetSubId": "pasillo_segundo_nivel_escaleras",
+      "position": "3.950 -0.400 -0.350",
+      "rotation": "0 -90 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.044Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    81.18,
+    48.03
+  ],
+  "ubicacion": "Primer Nivel Cafeteria mesas lado escaleras",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.044Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783032752/IMG_20260315_054843_00_merged-convertido-de-jpg_khnjja.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46ee73196bce1887b7deff"
+  },
+  "subId": "pasillo_segundo_nivel_escaleras",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_segundo_nivel_salones21_y_22",
+      "position": "-4.800 0.350 -0.250",
+      "rotation": "10 95 0"
+    },
+    {
+      "targetSubId": "pasillo_cafeteria_mesas_lado_escaleras",
+      "position": "-1.400 -0.400 5.300",
+      "rotation": "0 -180 0"
+    },
+    {
+      "targetSubId": "pasillo_c30",
+      "position": "0.250 -0.400 5.400",
+      "rotation": "0 -185 0"
+    },
+    {
+      "targetSubId": "c20",
+      "position": "1.62 -0.19 -1.77",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": -84,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.044Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    82.2,
+    47.93
+  ],
+  "ubicacion": "Pasillo de segundo Nivel Escaleras",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.044Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783032081/IMG_20260315_055309_00_merged_1_ekouzh.jpg"
+},
+{
+  "_id": {
+    "$oid": "6a46bf9e030c320ca593bb85"
+  },
+  "subId": "entrada_peatonal",
+  "conexiones": [
+    {
+      "targetSubId": "entrada_principal",
+      "position": "-0.100 -0.350 4.150",
+      "rotation": "0 180 0"
+    },
+    {
+      "targetSubId": "camino_entrada_dos",
+      "position": "0.200 -0.200 -4.200",
+      "rotation": "10 0 0"
+    }
+  ],
+  "coordinacionAngulo": -92,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.045Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    72.53,
+    66.75
+  ],
+  "ubicacion": "entrada peatonal (entrada numero 2)",
+  "updatedAt": {
+    "$date": "2026-07-05T05:51:23.556Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783021723/IMG_20260314_005201_00_merged_yfxe2a.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46c177030c320ca593bc2b"
+  },
+  "subId": "entrada_principal",
+  "conexiones": [
+    {
+      "targetSubId": "entrada_peatonal",
+      "position": "4.300 0.000 -0.400",
+      "rotation": "10 -95 0"
+    },
+    {
+      "targetSubId": "camino_hacia_parqueo",
+      "position": "-0.300 -0.400 -3.850",
+      "rotation": "0 5 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.046Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    69.28,
+    66.75
+  ],
+  "ubicacion": "Entrada principal Kinal",
+  "updatedAt": {
+    "$date": "2026-07-05T05:51:06.071Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783022030/IMG_20260314_005506_00_merged_c72b6o.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46c4a8030c320ca593bcef"
+  },
+  "subId": "camino_hacia_parqueo",
+  "conexiones": [
+    {
+      "targetSubId": "entrada_principal",
+      "position": "-0.800 -0.400 6.350",
+      "rotation": "10 170 0"
+    },
+    {
+      "targetSubId": "entrada",
+      "position": "5.400 0.000 -1.500",
+      "rotation": "10 280 0"
+    },
+    {
+      "targetSubId": "parqueo_uno",
+      "position": "-0.650 -0.400 -6.150",
+      "rotation": "5 10 0"
+    }
+  ],
+  "coordinacionAngulo": 125,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.047Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    64.7,
+    59.26
+  ],
+  "ubicacion": "Camino hacia el parqueo privado de Kinal",
+  "updatedAt": {
+    "$date": "2026-07-05T05:50:02.284Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783022832/IMG_20260314_005616_00_merged_w1k92o.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46c922030c320ca593bde2"
+  },
+  "subId": "parqueo_uno",
+  "conexiones": [
+    {
+      "targetSubId": "camino_hacia_parqueo",
+      "position": "-2.500 -0.400 2.750",
+      "rotation": "0 140 0"
+    },
+    {
+      "targetSubId": "parqueo_dos",
+      "position": "0.000 -0.400 -3.600",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": 98,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.049Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    52.09,
+    50.48
+  ],
+  "ubicacion": "Parqueo mas cercano a la entrada",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.049Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783023973/IMG_20260314_005739_00_merged_tmmfxq.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46ca9f030c320ca593be1b"
+  },
+  "subId": "parqueo_dos",
+  "conexiones": [
+    {
+      "targetSubId": "parqueo_uno",
+      "position": "0.100 -0.400 -4.000",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "parqueo_tres",
+      "position": "-4.100 -0.400 0.550",
+      "rotation": "5 95 0"
+    }
+  ],
+  "coordinacionAngulo": -78,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.050Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    34.28,
+    49.9
+  ],
+  "ubicacion": "Parque de numero dos",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.050Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783024355/IMG_20260314_005904_00_merged_ou6b00.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46dd15030c320ca593bf50"
+  },
+  "subId": "parqueo_tres",
+  "conexiones": [
+    {
+      "targetSubId": "parqueo_dos",
+      "position": "-3.350 -0.400 0.100",
+      "rotation": "0 90 0"
+    },
+    {
+      "targetSubId": "cancha_sintetica_1",
+      "position": "0.000 -0.400 -3.750",
+      "rotation": "5 0 0"
+    },
+    {
+      "targetSubId": "parqueo_piedrin_parte2",
+      "position": "1.750 -0.400 2.900",
+      "rotation": "0 210 0"
+    }
+  ],
+  "coordinacionAngulo": 90,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.051Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    34.89,
+    40.97
+  ],
+  "ubicacion": "Parqueo en el piedrin",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.051Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783029088/IMG_20260314_013532_00_merged_w3kezm.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46de57030c320ca593bf8d"
+  },
+  "subId": "cancha_sintentica_2",
+  "conexiones": [
+    {
+      "targetSubId": "cancha_sintetica_1",
+      "position": "-0.200 -0.400 -3.700",
+      "rotation": "0 5 0"
+    }
+  ],
+  "coordinacionAngulo": -90,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.052Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    14.75,
+    39.68
+  ],
+  "ubicacion": "Cancha sintetica numero 2",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.052Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783029399/IMG_20260314_014052_00_merged_gjh4kl.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46df00030c320ca593bfd2"
+  },
+  "subId": "cancha_sintetica_1",
+  "conexiones": [
+    {
+      "targetSubId": "parqueo_tres",
+      "position": "0.100 -0.400 3.650",
+      "rotation": "5 180 0"
+    },
+    {
+      "targetSubId": "cancha_sintentica_2",
+      "position": "0.000 -0.400 -4.250",
+      "rotation": "5 0 0"
+    }
+  ],
+  "coordinacionAngulo": 90,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.052Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    26.04,
+    39.24
+  ],
+  "ubicacion": "Cancha sintetica numero 1",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.052Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783029572/IMG_20260314_014224_00_merged_wgamjv.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46e127030c320ca593c095"
+  },
+  "subId": "puerta_parqueo_canchas",
+  "conexiones": [
+    {
+      "targetSubId": "parqueo_piedrin_parte2",
+      "position": "0.150 -0.400 -3.550",
+      "rotation": "5 -5 0"
+    },
+    {
+      "targetSubId": "patio_basicos_3",
+      "position": "-0.150 -0.400 3.100",
+      "rotation": "0 165 0"
+    }
+  ],
+  "coordinacionAngulo": 75,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.053Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    48.83,
+    34.38
+  ],
+  "ubicacion": "Puerta de separacion entre parqueo y cachas de cemento",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.053Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783030530/IMG_20260314_043831_00_merged_bcwwdj.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46e3e1030c320ca593c175"
+  },
+  "subId": "parqueo_piedrin_parte2",
+  "conexiones": [
+    {
+      "targetSubId": "parqueo_tres",
+      "position": "-0.650 -0.400 -3.200",
+      "rotation": "0 10 0"
+    },
+    {
+      "targetSubId": "puerta_parqueo_canchas",
+      "position": "-0.500 -0.400 3.300",
+      "rotation": "0 170 0"
+    }
+  ],
+  "coordinacionAngulo": 84,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.054Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    44.15,
+    36.94
+  ],
+  "ubicacion": "Parque piedrin",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.054Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783030836/IMG_20260314_044015_00_merged_rqnl7d.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46e577030c320ca593c1fa"
+  },
+  "subId": "salon_b3_pasillo_1_diversificado",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_salonesI_diversificado",
+      "position": "0.750 -0.400 2.850",
+      "rotation": "0 210 0"
+    }
+  ],
+  "coordinacionAngulo": -176,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.055Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    73.96,
+    50.66
+  ],
+  "ubicacion": "Salon b3 en pasillo diversificado",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.055Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783031222/IMG_20260314_070307_00_merged_ze6iwe.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46ea87030c320ca593c3ed"
+  },
+  "subId": "pasillo_gradas_salonesi",
+  "conexiones": [
+    {
+      "targetSubId": "gradas_salones_i",
+      "position": "-0.250 0.200 3.650",
+      "rotation": "15 175 0"
+    },
+    {
+      "targetSubId": "bancas_afuera_cafeteria",
+      "position": "0.100 -0.400 -2.100",
+      "rotation": "5 -5 0"
+    }
+  ],
+  "coordinacionAngulo": 92,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.056Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    85.15,
+    47.74
+  ],
+  "ubicacion": "Pasillo con gradas hacia los salones i",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.056Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783032531/IMG_20260314_001424_00_merged_w5urcq.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46ec62030c320ca593c543"
+  },
+  "subId": "gradas_salones_i",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_gradas_salonesi",
+      "position": "0.000 -0.400 -2.000",
+      "rotation": "-15 0 0"
+    },
+    {
+      "targetSubId": "pasillo_salones_I_inicio",
+      "position": "2.950 0.800 0.150",
+      "rotation": "25 265 0"
+    }
+  ],
+  "coordinacionAngulo": 88,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.057Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    87.79,
+    47.6
+  ],
+  "ubicacion": "Gradas para los salones i",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.057Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783032995/IMG_20260314_000338_00_merged_ydutpw.webp"
+},
+{
+  "_id": {
+    "$oid": "6a46ed7e030c320ca593c591"
+  },
+  "subId": "pasillo_salones_I_inicio",
+  "conexiones": [
+    {
+      "targetSubId": "gradas_salones_i",
+      "position": "-0.150 -0.450 2.200",
+      "rotation": "5 180 0"
+    },
+    {
+      "targetSubId": "pasillo_salonesI_parte_dos",
+      "position": "-0.100 -0.400 -3.300",
+      "rotation": "10 0 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.057Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    87.91,
+    45.44
+  ],
+  "ubicacion": "Pasillo salones I parte 1",
+  "updatedAt": {
+    "$date": "2026-07-05T05:35:21.873Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783033292/IMG_20260313_235743_00_merged_x1lf5m.webp"
+},
+{
+  "_id": {
+    "$oid": "6a474a836e3cc60bddf7a9f6"
+  },
+  "subId": "pasillo_salonesI_parte_dos",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_salones_I_inicio",
+      "position": "0.000 -0.400 2.850",
+      "rotation": "0 180 0"
+    },
+    {
+      "targetSubId": "pasillo_salonesI_parte_tres",
+      "position": "0.150 -0.400 -3.150",
+      "rotation": "5 0 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.058Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    87.89,
+    38.67
+  ],
+  "ubicacion": "Pasillo salones I",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.058Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783061049/IMG_20260313_235847_00_merged_u1wmf9.webp"
+},
+{
+  "_id": {
+    "$oid": "6a475aa3fabf8826c0178eee"
+  },
+  "subId": "pasillo_salonesI_parte_tres",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_salonesI_parte_dos",
+      "position": "0.000 -0.400 2.400",
+      "rotation": "0 180 0"
+    },
+    {
+      "targetSubId": "pasillo_salonesI_parte_cuatro",
+      "position": "0.200 -0.400 -2.850",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.059Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    87.89,
+    36.36
+  ],
+  "ubicacion": "Pasillo salones I",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.059Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783060938/IMG_20260313_235931_00_merged_fhjvsc.webp"
+},
+{
+  "_id": {
+    "$oid": "6a475b0cfabf8826c0178f61"
+  },
+  "subId": "pasillo_salonesI_parte_cuatro",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_salonesI_parte_tres",
+      "position": "0.000 -0.400 2.200",
+      "rotation": "0 180 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.060Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    87.89,
+    34.06
+  ],
+  "ubicacion": "Pasillo salones I",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.060Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783061277/IMG_20260314_000010_00_merged_kgcmym.webp"
+},
+{
+  "_id": {
+    "$oid": "6a475fecfabf8826c0179230"
+  },
+  "subId": "bancas_afuera_cafeteria",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_cafeteria_mesas_lado_escaleras",
+      "position": "0.000 -0.400 -4.300",
+      "rotation": "0 5 0"
+    },
+    {
+      "targetSubId": "pasillo_gradas_salonesi",
+      "position": "0.550 -0.400 2.200",
+      "rotation": "5 185 0"
+    },
+    {
+      "targetSubId": "cafeteria",
+      "position": "-2.600 -0.400 0.350",
+      "rotation": "5 95 0"
+    }
+  ],
+  "coordinacionAngulo": 100,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.061Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    83.83,
+    47.74
+  ],
+  "ubicacion": "Pasillo con bancas afuera de cafeteria",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.061Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783062520/IMG_20260314_065928_00_merged_srtmqz.webp"
+},
+{
+  "_id": {
+    "$oid": "6a476116fabf8826c01792ad"
+  },
+  "subId": "cafeteria",
+  "conexiones": [
+    {
+      "targetSubId": "bancas_afuera_cafeteria",
+      "position": "-2.600 -0.950 2.100",
+      "rotation": "0 100 0"
+    },
+    {
+      "targetSubId": "pasillo_diversificado_2",
+      "position": "5.000 -0.700 1.550",
+      "rotation": "0 185 0"
+    }
+  ],
+  "coordinacionAngulo": -71,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.061Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    84.07,
+    51.18
+  ],
+  "ubicacion": "Cafeteria dentro del edificio",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.061Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783062816/IMG_20260314_070132_00_merged_zp4wlg.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4769bf1a061d9f6585ff81"
+  },
+  "subId": "capilla_diversificado",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_tres_capilla",
+      "position": "0.18 0.35 1.78",
+      "rotation": "0 -175 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.062Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    83.72,
+    54.8
+  ],
+  "ubicacion": "Capilla para los estudiantes de diversificado",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.062Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783064989/IMG_20260315_070601_00_merged_frvdga.webp"
+},
+{
+  "_id": {
+    "$oid": "6a476d331a061d9f65860295"
+  },
+  "subId": "salon_b2_pasillo_1_diversificado",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_salonesI_diversificado",
+      "position": "-0.100 -0.400 1.850",
+      "rotation": "0 180 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.063Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    74.52,
+    54.62
+  ],
+  "ubicacion": "salon b2 en pasillo diversificado",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.063Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783065925/IMG_20260315_065854_00_merged_n3cnyh.webp"
+},
+{
+  "_id": {
+    "$oid": "6a474d10af6a4cdc86b85d2b"
+  },
+  "subId": "salon_mecanica_c12",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_salones_mecanica",
+      "position": "0.800 0.000 3.950",
+      "rotation": "0 -175 0"
+    }
+  ],
+  "coordinacionAngulo": 96,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.063Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    79.53,
+    45.03
+  ],
+  "ubicacion": "Primer Nivel Salon Mecanica C12",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.063Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783024772/IMG_20260314_010948_00_merged_rnpown.webp"
+},
+{
+  "_id": {
+    "$oid": "6a47508aaf6a4cdc86b85e58"
+  },
+  "subId": "pasillo_segundo_nivel_salones21_y_22",
+  "conexiones": [
+    {
+      "targetSubId": "salon-c21",
+      "position": "2.900 0.750 0.150",
+      "rotation": "0 -105 0"
+    },
+    {
+      "targetSubId": "salon_c22",
+      "position": "-1.900 0.500 -0.300",
+      "rotation": "0 85 0"
+    },
+    {
+      "targetSubId": "pasillo_segundo_nivel_salonesc23_y_c24",
+      "position": "-0.850 0.000 5.200",
+      "rotation": "5 170 0"
+    },
+    {
+      "targetSubId": "pasillo_segundo_nivel_escaleras",
+      "position": "0.200 -0.500 -3.250",
+      "rotation": "0 -5 0"
+    }
+  ],
+  "coordinacionAngulo": -6,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.064Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    82.34,
+    44.71
+  ],
+  "ubicacion": "Segundo Nivel Pasillo frente a salones c21 y c22",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.064Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783023567/IMG_20260314_062740_00_merged_ryuf21.webp"
+},
+{
+  "_id": {
+    "$oid": "6a47533baf6a4cdc86b85f81"
+  },
+  "subId": "salon-c21",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_segundo_nivel_salones21_y_22",
+      "position": "-0.150 0.500 -3.800",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": -86,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.064Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    80.07,
+    44.48
+  ],
+  "ubicacion": "Segundo Nivel Salon C21 Electronica",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.064Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783023567/IMG_20260314_062929_00_merged_ofi4l5.webp"
+},
+{
+  "_id": {
+    "$oid": "6a475436af6a4cdc86b86013"
+  },
+  "subId": "salon_c22",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_segundo_nivel_salones21_y_22",
+      "position": "-0.200 0.600 -3.700",
+      "rotation": "5 0 0"
+    }
+  ],
+  "coordinacionAngulo": 86,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.065Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    84.39,
+    44.61
+  ],
+  "ubicacion": "Segundo Nivel Salón C22 Dibujo Técnico",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.065Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783023566/IMG_20260314_062631_00_merged_k2qbu4.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4756e7af6a4cdc86b860ab"
+  },
+  "subId": "pasillo_segundo_nivel_salonesc23_y_c24",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_segundo_nivel_salones21_y_22",
+      "position": "0.000 0.200 -3.000",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "afuera-baño",
+      "position": "-0.200 0.050 2.900",
+      "rotation": "0 175 0"
+    },
+    {
+      "targetSubId": "C24",
+      "position": "2.000 -0.400 0.250",
+      "rotation": "0 -95 0"
+    },
+    {
+      "targetSubId": "C23",
+      "position": "-2.200 -0.400 0.250",
+      "rotation": "0 85 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.066Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    82.42,
+    41.6
+  ],
+  "ubicacion": "Segundo Nivel Pasillo Salones C23 y c24",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.066Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/diebvfnxk/image/upload/v1783023567/IMG_20260314_063318_00_merged_impajt.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4763352aed124e6ab3d3e3"
+  },
+  "subId": "patio-cancha2",
+  "conexiones": [
+    {
+      "targetSubId": "patio-cancha1",
+      "position": "-0.200 -0.400 2.950",
+      "rotation": "0 -185 0"
+    },
+    {
+      "targetSubId": "patio-sillas",
+      "position": "0.350 -0.400 -2.900",
+      "rotation": "0 -5 0"
+    },
+    {
+      "targetSubId": "patio-patiobasicos",
+      "position": "3.000 -0.400 -1.800",
+      "rotation": "0 -55 0"
+    }
+  ],
+  "coordinacionAngulo": 80,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.066Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    68.16,
+    40.11
+  ],
+  "ubicacion": "Segunda cancha del patio",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.066Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dsvdzokcg/image/upload/v1783059740/Patio_cancha_2_eltyq6.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4765df2aed124e6ab3d402"
+  },
+  "subId": "patio-patiobasicos",
+  "conexiones": [
+    {
+      "targetSubId": "patio-sillas",
+      "position": "0.650 -0.400 -2.850",
+      "rotation": "0 -15 0"
+    },
+    {
+      "targetSubId": "patio-cancha2",
+      "position": "-2.750 -0.400 -1.000",
+      "rotation": "0 65 0"
+    },
+    {
+      "targetSubId": "patio-canchas-basicos-4",
+      "position": "2.950 -0.400 0.500",
+      "rotation": "0 -95 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.067Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    62.05,
+    33.63
+  ],
+  "ubicacion": "Conexión entre patios",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.067Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dsvdzokcg/image/upload/v1783059742/Patio-patio_basicos_pmimkx.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4761752aed124e6ab3d3c5"
+  },
+  "subId": "entrada-patio",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_cafeteria_mesas_lado_escaleras",
+      "position": "0.350 -0.400 2.950",
+      "rotation": "0 -170 0"
+    },
+    {
+      "targetSubId": "patio-cancha1",
+      "position": "1.000 -0.400 -2.800",
+      "rotation": "0 -30 0"
+    }
+  ],
+  "coordinacionAngulo": 98,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.068Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    77.88,
+    48.42
+  ],
+  "ubicacion": "Entrada al patio desde cafeteria",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.068Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dsvdzokcg/image/upload/v1783059736/Entrada_del_patio_xcqgwk.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4762632aed124e6ab3d3d4"
+  },
+  "subId": "patio-cancha1",
+  "conexiones": [
+    {
+      "targetSubId": "entrada-patio",
+      "position": "-3.750 -0.400 0.600",
+      "rotation": "0 100 0"
+    },
+    {
+      "targetSubId": "patio-cancha2",
+      "position": "2.000 -0.450 -3.700",
+      "rotation": "0 -25 0"
+    }
+  ],
+  "coordinacionAngulo": 63,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.068Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    73.19,
+    39.86
+  ],
+  "ubicacion": "Patio cancha más cercana a la entrada",
+  "updatedAt": {
+    "$date": "2026-07-05T05:57:39.945Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dsvdzokcg/image/upload/v1783059741/Patio_cancha_1_maiowv.webp"
+},
+{
+  "_id": {
+    "$oid": "6a47643d2aed124e6ab3d3f2"
+  },
+  "subId": "patio-sillas",
+  "conexiones": [
+    {
+      "targetSubId": "patio-cancha2",
+      "position": "-3.250 0.100 -0.350",
+      "rotation": "0 90 0"
+    },
+    {
+      "targetSubId": "patio-patiobasicos",
+      "position": "-0.650 -0.400 4.600",
+      "rotation": "5 -190 0"
+    },
+    {
+      "targetSubId": "pasillo_basicos_y_entrada_canchas",
+      "position": "0.200 0.000 -4.950",
+      "rotation": "10 0 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.069Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    62.46,
+    40.54
+  ],
+  "ubicacion": "Parte debajo del techo donde hay sillas",
+  "updatedAt": {
+    "$date": "2026-07-05T05:56:30.139Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dsvdzokcg/image/upload/v1783059740/patio-sillas_ybqqpx.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4786462aed124e6ab3d760"
+  },
+  "subId": "afuera-baño",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_segundo_nivel_salonesc23_y_c24",
+      "position": "0.250 -0.600 1.900",
+      "rotation": "0 -180 0"
+    },
+    {
+      "targetSubId": "afuera-c26-c27",
+      "position": "0.000 0.250 -3.000",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "C25",
+      "position": "3.250 -0.400 -0.150",
+      "rotation": "0 -90 0"
+    }
+  ],
+  "coordinacionAngulo": -180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.070Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    82.27,
+    39.42
+  ],
+  "ubicacion": "Afuera del baño, entre los salones",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.070Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dsvdzokcg/image/upload/v1783072300/Afuera_del_ba%C3%B1o_ymfz7h.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4787292aed124e6ab3d76f"
+  },
+  "subId": "afuera-c26-c27",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-baño",
+      "position": "-0.100 -0.450 2.100",
+      "rotation": "0 -185 0"
+    },
+    {
+      "targetSubId": "afuera-c28-c29",
+      "position": "0.150 -0.250 -2.350",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "C27",
+      "position": "2.300 -0.400 0.100",
+      "rotation": "0 -95 0"
+    },
+    {
+      "targetSubId": "C26",
+      "position": "-2.100 -0.400 -0.200",
+      "rotation": "0 85 0"
+    }
+  ],
+  "coordinacionAngulo": -180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.070Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    82.42,
+    36.2
+  ],
+  "ubicacion": "Afuera del C26 al C27",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.070Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dsvdzokcg/image/upload/v1783072168/Afuera_C26-C27_os16iv.webp"
+},
+{
+  "_id": {
+    "$oid": "6a47880c2aed124e6ab3d77d"
+  },
+  "subId": "afuera-c28-c29",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-c26-c27",
+      "position": "0.100 -0.350 -2.200",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "c29",
+      "position": "2.050 -0.250 -0.250",
+      "rotation": "0 -105 0"
+    },
+    {
+      "targetSubId": "C28",
+      "position": "-2.100 -0.250 -0.700",
+      "rotation": "0 85 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.071Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    82.42,
+    33.09
+  ],
+  "ubicacion": "Afuera del c28 y c29",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.071Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dsvdzokcg/image/upload/v1783059725/Afuera_C28-C29_fkbfgr.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4788c72aed124e6ab3d78e"
+  },
+  "subId": "c29",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-c28-c29",
+      "position": "2.550 -0.250 1.250",
+      "rotation": "0 -105 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.071Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    80.07,
+    32.36
+  ],
+  "ubicacion": "C29",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.071Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783150921/IMG_20260315_050013_00_merged_cd6qqv.jpg"
+},
+{
+  "_id": {
+    "$oid": "6a4789012aed124e6ab3d793"
+  },
+  "subId": "C28",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-c28-c29",
+      "position": "-3.100 -0.400 0.150",
+      "rotation": "0 90 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.072Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    84.76,
+    32.57
+  ],
+  "ubicacion": "C28",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.072Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783150861/IMG_20260315_050519_00_merged_1_zck2wn.jpg"
+},
+{
+  "_id": {
+    "$oid": "6a48a964ef12a64dc4c37542"
+  },
+  "subId": "pasillo_h_baños",
+  "conexiones": [
+    {
+      "targetSubId": "h32-baños",
+      "position": "-1.400 -0.400 -4.550",
+      "rotation": "0 5 0"
+    },
+    {
+      "targetSubId": "escalera-piso2-piso3",
+      "position": "1.800 -0.400 5.200",
+      "rotation": "0 -90 0"
+    },
+    {
+      "targetSubId": "pasillo_h_pasilloSinSalida",
+      "position": "3.150 0.400 -0.600",
+      "rotation": "0 -85 0"
+    },
+    {
+      "targetSubId": "gradas_h_piso3_piso4",
+      "position": "1.850 -0.400 2.700",
+      "rotation": "0 -90 0"
+    }
+  ],
+  "coordinacionAngulo": 93,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.073Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    62.19,
+    46.09
+  ],
+  "ubicacion": "Edificio h piso 3 naños",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.073Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783146855/IMG_20260314_071328_00_merged_fbv4ro.webp"
+},
+{
+  "_id": {
+    "$oid": "6a48ab92ef12a64dc4c375e5"
+  },
+  "subId": "pasillo_h_pasilloSinSalida",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_h_baños",
+      "position": "3.750 -0.400 0.000",
+      "rotation": "0 -95 0"
+    }
+  ],
+  "coordinacionAngulo": -95,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.073Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    62.11,
+    41.78
+  ],
+  "ubicacion": "Edificio h, nivel 3",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.073Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783147442/IMG_20260314_071353_00_merged_zrfvqm.webp"
+},
+{
+  "_id": {
+    "$oid": "6a48acc3ef12a64dc4c375f4"
+  },
+  "subId": "gradas_h_piso3_piso4",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_h_baños",
+      "position": "1.200 -0.850 -2.250",
+      "rotation": "-10 5 0"
+    },
+    {
+      "targetSubId": "edificio_h_piso4_pasillo",
+      "position": "-1.450 0.800 -2.900",
+      "rotation": "20 10 0"
+    }
+  ],
+  "coordinacionAngulo": 2,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.074Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    63.33,
+    43.89
+  ],
+  "ubicacion": "Edificio h nivel 3 gradas",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.074Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783147756/IMG_20260314_071811_00_merged_e5pbft.webp"
+},
+{
+  "_id": {
+    "$oid": "6a48ad5def12a64dc4c37602"
+  },
+  "subId": "edificio_h_piso4_pasillo",
+  "conexiones": [
+    {
+      "targetSubId": "gradas_h_piso3_piso4",
+      "position": "2.100 -0.400 0.450",
+      "rotation": "-5 265 0"
+    },
+    {
+      "targetSubId": "cuarto nivel h",
+      "position": "0.06 0.50 -2.76",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": 83,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.075Z"
+  },
+  "nivel": "CUARTO NIVEL",
+  "posicion": [
+    63.59,
+    45.99
+  ],
+  "ubicacion": "Edificio h nivel 4 pasillo",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.075Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783147870/IMG_20260314_071841_00_merged_sakeps.webp"
+},
+{
+  "_id": {
+    "$oid": "6a48af4eef12a64dc4c3765f"
+  },
+  "subId": "salon-b22",
+  "conexiones": [
+    {
+      "targetSubId": "f_pasillo_1",
+      "position": "2.150 0.250 2.650",
+      "rotation": "0 -95 0"
+    }
+  ],
+  "coordinacionAngulo": -83,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.075Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    75,
+    51.03
+  ],
+  "ubicacion": "Salon nivel 2 edificio b",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.075Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783148408/IMG_20260316_032415_00_merged_ttizgu.webp"
+},
+{
+  "_id": {
+    "$oid": "6a48aff9ef12a64dc4c37690"
+  },
+  "subId": "salon-b21",
+  "conexiones": [
+    {
+      "targetSubId": "f_pasillo_1",
+      "position": "2.900 0.350 2.000",
+      "rotation": "5 255 0"
+    }
+  ],
+  "coordinacionAngulo": 6,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.076Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    75.16,
+    55.19
+  ],
+  "ubicacion": "Salones en segundo nivel edificio b",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.076Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783148873/IMG_20260316_032221_00_merged_szdk8y.webp"
+},
+{
+  "_id": {
+    "$oid": "6a48b5c25ab7910bb3a50047"
+  },
+  "subId": "C24",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_segundo_nivel_salonesc23_y_c24",
+      "position": "-0.900 -0.400 -3.000",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": -92,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.077Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    80,
+    41.6
+  ],
+  "ubicacion": "Salon c24",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.077Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783150062/IMG_20260314_062929_00_merged_ix1qzw.webp"
+},
+{
+  "_id": {
+    "$oid": "6a48b6205ab7910bb3a50053"
+  },
+  "subId": "C23",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_segundo_nivel_salonesc23_y_c24",
+      "position": "-0.050 -0.400 3.350",
+      "rotation": "0 -185 0"
+    }
+  ],
+  "coordinacionAngulo": -86,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.078Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    84.47,
+    41.39
+  ],
+  "ubicacion": "Salon c23",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.078Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783150263/IMG_20260314_063418_00_merged_z9ecaw.webp"
+},
+{
+  "_id": {
+    "$oid": "6a48b7115ab7910bb3a5006b"
+  },
+  "subId": "C25",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-baño",
+      "position": "-2.850 -0.400 0.250",
+      "rotation": "0 -265 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.079Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    85.2,
+    38.69
+  ],
+  "ubicacion": "Salon c25",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.079Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783150395/IMG_20260314_051410_00_merged_dr1rer.webp"
+},
+{
+  "_id": {
+    "$oid": "6a48b7ae5ab7910bb3a5007c"
+  },
+  "subId": "C27",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-c26-c27",
+      "position": "-2.550 -0.400 -0.750",
+      "rotation": "0 90 0"
+    }
+  ],
+  "coordinacionAngulo": -180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.079Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    84.76,
+    35.99
+  ],
+  "ubicacion": "Salon c27",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.079Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783150513/IMG_20260314_024648_00_merged_djy7r6.webp"
+},
+{
+  "_id": {
+    "$oid": "6a48b81a5ab7910bb3a50088"
+  },
+  "subId": "C26",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-c26-c27",
+      "position": "0.250 -0.400 3.350",
+      "rotation": "0 -175 0"
+    }
+  ],
+  "coordinacionAngulo": 88,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.080Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    80.22,
+    35.68
+  ],
+  "ubicacion": "Salon c26",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.080Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783150658/IMG_20260314_025031_00_merged_kmji94.webp"
+},
+{
+  "_id": {
+    "$oid": "6a49783fe21a80a2ab3634df"
+  },
+  "subId": "pasillo_c30",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_segundo_nivel_escaleras",
+      "position": "-1.300 -0.400 5.050",
+      "rotation": "0 175 0"
+    },
+    {
+      "targetSubId": "pasillo_c31_c32",
+      "position": "-2.500 -0.400 -0.350",
+      "rotation": "0 85 0"
+    }
+  ],
+  "coordinacionAngulo": -95,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.081Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    81.15,
+    47.35
+  ],
+  "ubicacion": "Pasillo salones c30",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.081Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783199886/foto3_gw7ezb.webp"
+},
+{
+  "_id": {
+    "$oid": "6a497ad6e21a80a2ab3634f8"
+  },
+  "subId": "pasillo_c31_c32",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_c30",
+      "position": "0.100 -0.400 -3.000",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "pasillo_c33_c34",
+      "position": "0.050 -0.400 2.700",
+      "rotation": "0 175 0"
+    },
+    {
+      "targetSubId": "C31",
+      "position": "-2.000 -0.400 -0.150",
+      "rotation": "0 90 0"
+    },
+    {
+      "targetSubId": "C32",
+      "position": "2.300 -0.400 -0.300",
+      "rotation": "0 -90 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.081Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    81.06,
+    45
+  ],
+  "ubicacion": "Pasillo entre c31 c32",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.081Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783200489/IMG_20260314_051553_00_merged_hun4ss.webp"
+},
+{
+  "_id": {
+    "$oid": "6a497b64e21a80a2ab363506"
+  },
+  "subId": "pasillo_c33_c34",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_c31_c32",
+      "position": "0.100 -0.400 -3.000",
+      "rotation": "0 -5 0"
+    },
+    {
+      "targetSubId": "pasillo_c35_baños",
+      "position": "-0.300 -0.400 3.200",
+      "rotation": "0 175 0"
+    },
+    {
+      "targetSubId": "C34",
+      "position": "1.800 -0.400 -0.200",
+      "rotation": "0 -95 0"
+    },
+    {
+      "targetSubId": "C33",
+      "position": "-2.100 -0.400 -0.250",
+      "rotation": "0 90 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.082Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    81.06,
+    42.03
+  ],
+  "ubicacion": "Pasillo entre c33-c34",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.082Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783200653/IMG_20260314_051514_00_merged_eqio3h.webp"
+},
+{
+  "_id": {
+    "$oid": "6a497bf4e21a80a2ab363514"
+  },
+  "subId": "pasillo_c35_baños",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_c33_c34",
+      "position": "0.000 -0.400 -3.000",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "pasillo_c36_37",
+      "position": "-0.250 -0.400 3.750",
+      "rotation": "0 -185 0"
+    },
+    {
+      "targetSubId": "C35",
+      "position": "-2.900 -0.400 -0.200",
+      "rotation": "0 -270 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.083Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    81.06,
+    39.95
+  ],
+  "ubicacion": "Pasillo entre baños y c35",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.083Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783200794/IMG_20260314_051335_00_merged_d3fnvm.webp"
+},
+{
+  "_id": {
+    "$oid": "6a497fe0e21a80a2ab363595"
+  },
+  "subId": "pasillo_c36_37",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_c35_baños",
+      "position": "0.000 -0.400 -3.000",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "pasillo_c38_c39",
+      "position": "-0.100 -0.400 2.900",
+      "rotation": "0 -180 0"
+    },
+    {
+      "targetSubId": "C37",
+      "position": "-2.000 -0.400 0.100",
+      "rotation": "0 90 0"
+    },
+    {
+      "targetSubId": "C36",
+      "position": "2.100 -0.400 0.050",
+      "rotation": "0 -95 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.083Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    81.15,
+    36.59
+  ],
+  "ubicacion": "Pasillo entre c36_c37",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.083Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783201797/IMG_20260314_050956_00_merged_ajutyg.webp"
+},
+{
+  "_id": {
+    "$oid": "6a49804ce21a80a2ab3635a4"
+  },
+  "subId": "pasillo_c38_c39",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_c36_37",
+      "position": "0.350 -0.400 -3.000",
+      "rotation": "0 -5 0"
+    },
+    {
+      "targetSubId": "C39",
+      "position": "-1.800 -0.400 -0.150",
+      "rotation": "0 90 0"
+    },
+    {
+      "targetSubId": "C38",
+      "position": "2.300 -0.400 0.000",
+      "rotation": "0 -100 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.084Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    81.15,
+    34.24
+  ],
+  "ubicacion": "Pasillo entre c38 c39",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.084Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783201913/IMG_20260314_051202_00_merged_gwaagk.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4980e9e21a80a2ab3635b2"
+  },
+  "subId": "C39",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_c38_c39",
+      "position": "-2.950 -0.400 -0.200",
+      "rotation": "0 85 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.085Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    83.33,
+    34.24
+  ],
+  "ubicacion": "C39",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.085Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783202061/IMG_20260314_050550_00_merged_az6emx.webp"
+},
+{
+  "_id": {
+    "$oid": "6a498164e21a80a2ab3635c3"
+  },
+  "subId": "C38",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_c38_c39",
+      "position": "-3.400 -0.400 -0.350",
+      "rotation": "0 80 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.085Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    78.97,
+    33.38
+  ],
+  "ubicacion": "C38",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.085Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783202125/IMG_20260314_050459_00_merged_jxoo0l.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4981f7e21a80a2ab3635d1"
+  },
+  "subId": "C37",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_c36_37",
+      "position": "0.100 -0.400 -3.300",
+      "rotation": "0 -5 0"
+    }
+  ],
+  "coordinacionAngulo": 87,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.086Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    83.42,
+    36.84
+  ],
+  "ubicacion": "C37",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.086Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783202328/IMG_20260314_051124_00_merged_utqzdh.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4982a5e21a80a2ab3635df"
+  },
+  "subId": "C36",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_c36_37",
+      "position": "-0.100 -0.400 -4.100",
+      "rotation": "0 5 0"
+    }
+  ],
+  "coordinacionAngulo": -81,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.086Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    79.14,
+    36.84
+  ],
+  "ubicacion": "C36",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.086Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783202447/IMG_20260314_051034_00_merged_axavdp.webp"
+},
+{
+  "_id": {
+    "$oid": "6a498301e21a80a2ab3635ed"
+  },
+  "subId": "C35",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_c35_baños",
+      "position": "-3.150 -0.400 0.350",
+      "rotation": "0 95 0"
+    }
+  ],
+  "coordinacionAngulo": -180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.087Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    83.94,
+    39.58
+  ],
+  "ubicacion": "C35",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.087Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783202539/IMG_20260314_051410_00_merged_porael.webp"
+},
+{
+  "_id": {
+    "$oid": "6a498365e21a80a2ab3635fb"
+  },
+  "subId": "C34",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_c33_c34",
+      "position": "0.600 -0.400 -4.050",
+      "rotation": "0 -5 0"
+    }
+  ],
+  "coordinacionAngulo": -88,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.088Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    79.14,
+    41.78
+  ],
+  "ubicacion": "C34",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.088Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783202328/IMG_20260314_051124_00_merged_utqzdh.webp"
+},
+{
+  "_id": {
+    "$oid": "6a498a4be21a80a2ab36365e"
+  },
+  "subId": "C33",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_c33_c34",
+      "position": "-3.950 -0.400 0.950",
+      "rotation": "0 90 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.088Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    83.68,
+    42.11
+  ],
+  "ubicacion": "C33",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.088Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783204520/IMG_20260314_051742_00_merged_ulbuvy.webp"
+},
+{
+  "_id": {
+    "$oid": "6a498b1de21a80a2ab36366f"
+  },
+  "subId": "C31",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_c31_c32",
+      "position": "-3.300 -0.400 1.050",
+      "rotation": "0 90 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.089Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    83.77,
+    45.12
+  ],
+  "ubicacion": "C31",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.089Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783204520/IMG_20260314_051742_00_merged_ulbuvy.webp"
+},
+{
+  "_id": {
+    "$oid": "6a498b31e21a80a2ab363673"
+  },
+  "subId": "C32",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_c31_c32",
+      "position": "-3.500 -0.400 0.750",
+      "rotation": "0 90 0"
+    }
+  ],
+  "coordinacionAngulo": 0,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.089Z"
+  },
+  "nivel": "TERCER NIVEL",
+  "posicion": [
+    79.05,
+    45.02
+  ],
+  "ubicacion": "C32",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.089Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/djuxr89ny/image/upload/v1783204520/IMG_20260314_051742_00_merged_ulbuvy.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4991a35e2f00011ec875c8"
+  },
+  "subId": "electronica_basicos",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_basicos_entrada_patio",
+      "position": "-1.200 0.000 -4.000",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "laboratorio_electricidad_basicos",
+      "position": "1.050 0.000 4.050",
+      "rotation": "0 220 0"
+    }
+  ],
+  "coordinacionAngulo": 180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.090Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    58.19,
+    49.04
+  ],
+  "ubicacion": "electronica basicos",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.090Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783206229/IMG_20260314_060957_00_merged_pbuudd.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4992085e2f00011ec87614"
+  },
+  "subId": "laboratorio_electricidad_basicos",
+  "conexiones": [
+    {
+      "targetSubId": "electronica_basicos",
+      "position": "0.150 0.000 -3.650",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": 90,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.090Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    60.59,
+    51.3
+  ],
+  "ubicacion": "laboratorio electricidad basicos",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.090Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783206498/IMG_20260314_060834_00_merged_g0rkec.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4994bb69c92f286454637d"
+  },
+  "subId": "mecanica_basicos_h12",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-h12",
+      "position": "0.00 0.53 3.93",
+      "rotation": "0 -195 0"
+    }
+  ],
+  "coordinacionAngulo": 30,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.091Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    55.65,
+    49.04
+  ],
+  "ubicacion": "afuera del pasio h-12",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.091Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783207054/IMG_20260314_061601_00_merged_a3ng8b.webp"
+},
+{
+  "_id": {
+    "$oid": "6a4996e069c92f28645463d4"
+  },
+  "subId": "electricidad basicos segundo nivel",
+  "conexiones": [
+    {
+      "targetSubId": "afuera-h22",
+      "position": "-2.150 0.150 2.200",
+      "rotation": "0 -240 0"
+    }
+  ],
+  "coordinacionAngulo": -20,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.092Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    55.8,
+    48.76
+  ],
+  "ubicacion": "electricidad basicos segundo nivel",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.092Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783207606/IMG_20260314_055113_00_merged_mejsqr.webp"
+},
+{
+  "_id": {
+    "$oid": "6a49985969c92f28645463e7"
+  },
+  "subId": "capilla_basicos",
+  "conexiones": [
+    {
+      "targetSubId": "entrada",
+      "position": "2.150 0.100 0.400",
+      "rotation": "0 200 0"
+    }
+  ],
+  "coordinacionAngulo": 94,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.093Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    64.29,
+    52.9
+  ],
+  "ubicacion": "capilla basicos",
+  "updatedAt": {
+    "$date": "2026-07-05T05:54:17.777Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783207999/IMG_20260226_064329_00_016_PureShot_iguxb5.webp"
+},
+{
+  "_id": {
+    "$oid": "6a49994969c92f286454643b"
+  },
+  "subId": "g_entrada_2",
+  "conexiones": [
+    {
+      "targetSubId": "f_pasillo_g",
+      "position": "-0.300 -0.950 4.600",
+      "rotation": "0 -185 0"
+    },
+    {
+      "targetSubId": "g_gradas_entrada",
+      "position": "0.100 -0.300 -3.900",
+      "rotation": "0 0 0"
+    },
+    {
+      "targetSubId": "segundo_nivel_capilla_basicos",
+      "position": "-3.100 0.500 0.100",
+      "rotation": "0 80 0"
+    }
+  ],
+  "coordinacionAngulo": 136,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.094Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    67.82,
+    51.25
+  ],
+  "ubicacion": "g entrada 2",
+  "updatedAt": {
+    "$date": "2026-07-05T06:23:59.280Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783208209/IMG_20260316_032102_00_merged_zebilk.webp"
+},
+{
+  "_id": {
+    "$oid": "6a499aba69c92f2864546476"
+  },
+  "subId": "segundo_nivel_capilla_basicos",
+  "conexiones": [
+    {
+      "targetSubId": "g_entrada_2",
+      "position": "-0.250 0.600 2.400",
+      "rotation": "20 -185 0"
+    }
+  ],
+  "coordinacionAngulo": 63,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.095Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    65.7,
+    52.5
+  ],
+  "ubicacion": "segundo nivel capilla basicos afuera tics",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.095Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783208346/IMG_20260316_032041_00_merged_c2o4kq.webp"
+},
+{
+  "_id": {
+    "$oid": "6a49a05e69c92f2864546669"
+  },
+  "subId": "c20",
+  "conexiones": [
+    {
+      "targetSubId": "pasillo_segundo_nivel_escaleras",
+      "position": "0 0.5 -3",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": 83,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.096Z"
+  },
+  "nivel": "SEGUNDO NIVEL",
+  "posicion": [
+    84.1,
+    47.72
+  ],
+  "ubicacion": "salon C20",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.096Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783210046/IMG_20260315_052151_00_merged_eeftyy.webp"
+},
+{
+  "_id": {
+    "$oid": "6a49a18069c92f2864546705"
+  },
+  "subId": "taller_mecanica_lado_a",
+  "conexiones": [
+    {
+      "targetSubId": "taller_mecanica-lado-b",
+      "position": "1.900 0.500 -0.650",
+      "rotation": "0 -75 0"
+    },
+    {
+      "targetSubId": "pasillo_salones_mecanica",
+      "position": "0.000 0.000 -3.300",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": 100,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.096Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    83.69,
+    45.16
+  ],
+  "ubicacion": "primer nivel taller_mecanica_lado_a",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.096Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783210319/IMG_20260314_023710_00_merged_wutipt.webp"
+},
+{
+  "_id": {
+    "$oid": "6a49a23269c92f2864546710"
+  },
+  "subId": "entreda_dos_mecanica",
+  "conexiones": [
+    {
+      "targetSubId": "taller_mecanica-lado-b",
+      "position": "3.250 -0.400 -0.700",
+      "rotation": "10 -75 0"
+    },
+    {
+      "targetSubId": "c14",
+      "position": "-2.650 0.000 -0.150",
+      "rotation": "0 100 0"
+    },
+    {
+      "targetSubId": "taller_mecanica",
+      "position": "-1.550 0.000 -4.100",
+      "rotation": "0 15 0"
+    },
+    {
+      "targetSubId": "pasillo_salones_mecanica",
+      "position": "1.200 -0.750 3.750",
+      "rotation": "0 200 0"
+    }
+  ],
+  "coordinacionAngulo": -163,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.097Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    81.56,
+    41.89
+  ],
+  "ubicacion": "entreda dos mecanica",
+  "updatedAt": {
+    "$date": "2026-07-05T06:05:07.930Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783210510/IMG_20260316_033027_00_merged_ocbliy.webp"
+},
+{
+  "_id": {
+    "$oid": "6a49a32869c92f2864546723"
+  },
+  "subId": "c14",
+  "conexiones": [
+    {
+      "targetSubId": "entreda_dos_mecanica",
+      "position": "0.000 0.000 -3.750",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": -80,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.098Z"
+  },
+  "nivel": "PRIMER NIVEL",
+  "posicion": [
+    79.57,
+    41.51
+  ],
+  "ubicacion": "c14",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.098Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783210752/IMG_20260314_023222_00_merged_x89eje.webp"
+},
+{
+  "_id": {
+    "$oid": "6a49aa3469c92f2864546e13"
+  },
+  "subId": "cuarto nivel h",
+  "conexiones": [
+    {
+      "targetSubId": "edificio_h_piso4_pasillo",
+      "position": "2.450 0.500 0.150",
+      "rotation": "0 -80 0"
+    },
+    {
+      "targetSubId": "afuera-g42",
+      "position": "0.000 0.000 -2.750",
+      "rotation": "0 0 0"
+    }
+  ],
+  "coordinacionAngulo": -180,
+  "createdAt": {
+    "$date": "2026-07-05T05:31:06.098Z"
+  },
+  "nivel": "CUARTO NIVEL",
+  "posicion": [
+    62.28,
+    45.87
+  ],
+  "ubicacion": "cuarto nivel h",
+  "updatedAt": {
+    "$date": "2026-07-05T05:31:06.098Z"
+  },
+  "urlImagen": "https://res.cloudinary.com/dut08rmaz/image/upload/v1783212497/IMG_20260314_071923_00_merged_s0qpmb.webp"
+}]
